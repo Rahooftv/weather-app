@@ -58,17 +58,6 @@ function App() {
         </div>
       )}
 
-     <ToastContainer
-        position="top-center"   
-        autoClose={3000}
-        hideProgressBar={false}
-        newestOnTop={true}
-        closeOnClick
-        pauseOnHover
-        draggable
-        theme="light"
-      />
-
 
     </div>
     </div>
